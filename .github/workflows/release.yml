@@ -20,11 +20,11 @@ jobs:
         with:
           files: NovariaMC-*.apk
           body: |
-            Actualizacion de pulido visual y experiencia.
+            Actualizacion 0.1.4 centrada en el gestor, el panel web local y estabilidad.
 
             Cambios principales:
-            - Cards de ajustes con estilo mas consistente.
-            - Constructor MOTD integrado al nuevo diseno.
-            - Cards de CPU Java y Version de Java unificadas visualmente.
-            - Pantalla de Dependencias pulida con contenedores y estados mas limpios.
-            - Mantiene el sistema de actualizaciones basado en GitHub Releases.
+            - Frente a 0.1.3, el gestor ahora permite configurar semilla y tipo de mundo desde Ajustes.
+            - El panel web del inventario mejora el menu de jugador: se abre desde el render 3D y queda por encima de los slots.
+            - La accion Quitar fuego ahora usa comandos mas compatibles, dura mas tiempo y no llena el chat con feedback.
+            - Correcciones visuales en el inventario para evitar paneles o slots con apariencia transparente.
+            - Pasada de estabilidad: checks de build/lint, version 0.1.4 y ajustes menores de notificaciones/crash reporting.
