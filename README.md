@@ -14,7 +14,7 @@ Esta pensada para personas que quieren un gestor practico de servidores en Andro
 - Gestionar archivos del servidor, mundos, copias de seguridad, mods, plugins y configuracion.
 - Monitorear RAM, CPU, temperatura, bateria, tiempo encendido y jugadores conectados.
 - Importar mundos Bedrock `.mcworld` y usar herramientas de conversion integradas cuando sea compatible.
-- Configurar Playit para acceso publico.
+- Configurar Playit para acceso público, con instalación del agente, asignación de túneles por servidor y reconexión automática cuando la cuenta lo permite.
 - Buscar actualizaciones de la app mediante GitHub Releases.
 
 ## Estado de desarrollo

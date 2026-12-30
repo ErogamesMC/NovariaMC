@@ -20,7 +20,7 @@ Configuracion recomendada:
 
 - Instala Java 21 para Paper, Fabric, NeoForge modernos y versiones recientes de Minecraft.
 - Instala Java 8 solo cuando trabajes con Forge antiguo o servidores legacy.
-- Instala Playit si quieres que amigos fuera de tu red local se conecten.
+- Si quieres que amigos fuera de tu red se conecten, puedes activar la conexión pública automática con Playit al crear el servidor.
 - Instala Chunker si planeas importar o convertir mundos Bedrock `.mcworld`.
 
 Si una dependencia falla, reinstalala desde esta pantalla antes de crear o iniciar un servidor.
@@ -60,19 +60,21 @@ El panel web local te permite gestionar el servidor desde una PC en la misma red
 
 El telefono y la PC deben estar conectados a la misma red local.
 
-## 6. Acceso publico con Playit
+## 6. Acceso público con Playit
 
-Playit permite que personas fuera de tu red local se conecten.
+Playit permite que jugadores fuera de tu red local se conecten al servidor.
 
-Flujo basico:
+### Conexión automática (desde NovariaMC 0.1.5)
 
-1. Instala Playit desde dependencias.
-2. Abre la consola de un servidor.
-3. Abre la pestaña de Playit.
-4. Reclama o configura el agente de Playit.
-5. Inicia el servidor y manten Playit activo.
+1. Al crear un servidor, activa la opción **Conexión pública automática · Playit**. También puedes activarla desde la consola de un servidor existente, en su pestaña Playit.
+2. Inicia el servidor. NovariaMC prepara el agente y comprueba los puertos.
+3. Si todavía no has vinculado tu cuenta, pulsa **Vincular cuenta de Playit**, crea o inicia sesión en tu cuenta y aprueba el agente.
+4. NovariaMC intenta crear o reutilizar los túneles mediante la API de Playit. Cuando estén asignados, copia o comparte las direcciones de Java o Bedrock que aparezcan en el servidor.
+5. En los siguientes inicios, la aplicación verifica los túneles existentes y vuelve a intentar la conexión cuando sea necesario.
 
-Si Playit dice que el agente no tiene tuneles asignados, abre la pagina de cuenta de Playit y asigna el tunel al agente actual.
+La creación automática depende de los permisos, la verificación de cuenta y los límites de Playit. Si el proveedor requiere un paso manual, NovariaMC muestra el puerto y el protocolo necesarios junto con el acceso a la página de túneles de tu cuenta. Las configuraciones de NetherNet que requieran señalización especial usan un flujo guiado.
+
+Esta función está en validación con dispositivos y cuentas reales. Si una dirección no aparece, revisa el diagnóstico en la pestaña Playit y utiliza **Reintentar** o **Abrir túneles**.
 
 ## 7. Importar mundos
 
